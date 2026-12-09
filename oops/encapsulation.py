@@ -1,5 +1,6 @@
 
-# Encapsulation means wrapping data and methods together inside a class and controlling access to data.
+# Encapsulation means wrapping data and methods together
+#  inside a class and controlling access to data.
 
 # Python naming conventions:
 # - Public: name

@@ -1,3 +1,6 @@
+
+#abstract mthod is used to protect data from unauthorized access
+
 from abc import ABC, abstractmethod
 
 class vehicle(ABC):

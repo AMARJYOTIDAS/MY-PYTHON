@@ -1,0 +1,28 @@
+# which one class is inherited from (aquires) the properies
+# and methods from another class
+
+1. single inheritance
+
+class father:
+    def house(self):
+        print("fahther owns the house")
+
+class son(father):
+    def bike(self):
+        print("son owns the bike")
+
+fth = father()
+fth.house()
+sn = son()
+sn.house()
+sn.bike()
+
+2.multiple inheritance
+
+one child class to multiple parent class
+
+
+3. hierarchical inheritance
+multiple class to one child class
+
+ 
