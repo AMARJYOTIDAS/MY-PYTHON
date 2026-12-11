@@ -23,8 +23,14 @@
 #     print(i)
 #     i = i + 1
 
-i = 5
+# i = 5
 
-while i >= 1:
+# while i >= 1:
+#     print(i)
+#     i = i - 1
+
+for i in range(1,10,5):
     print(i)
-    i = i - 1
+# it umps by  5 time means
+# 1 + 5 = 6
+# then 6 + 5 = 11 but 11 is not less than 10 so it stops
