@@ -13,3 +13,4 @@ class Solution:
 
 s = Solution()
 print(s.solve(3,[1,3,5,4,2]))
+print(s.solve(0,[1,1,2,3,6,8,2]))
